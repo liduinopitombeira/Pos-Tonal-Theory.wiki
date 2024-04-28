@@ -1,6 +1,6 @@
 Pos-Tonal-Theory wiki!
 
-O script ferramentaspitchclass contempla as seguintes funções
+O script _ferramentaspitchclass.py_ contempla as seguintes funções
 
 1) Paleta Tn/TnI
 2) Forma prima
